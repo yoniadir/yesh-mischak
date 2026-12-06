@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T13:27:56+02:00",
+  "generated_at": "2026-12-06T13:19:17+02:00",
   "timezone": "Asia/Jerusalem",
   "sources": [
     {
@@ -15,16 +15,6 @@
     }
   ],
   "events": [
-    {
-      "id": "sportpalace:B4BCBCE3-84A9-4F63-AFDC-BCEA5D89DC1A:2026-11-28",
-      "date": "2026-11-28",
-      "time": "19:00",
-      "title": "מכבי ת\"א-הפועל פ\"ת",
-      "kind": "football",
-      "status": "confirmed",
-      "source": "sportpalace",
-      "url": "https://www.sportpalace.co.il/tlv-faclities/sport-halls/menora-hall/menorah-mivtachim-hall-events-calendar/מכבי-ת-א-עירוני-קריית-אתא-3"
-    },
     {
       "id": "sportpalace:E26974D9-DFF2-47C7-BCFE-D1C3FD1C378E:2026-12-03",
       "date": "2026-12-03",
