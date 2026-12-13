@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T19:41:02+02:00",
+  "generated_at": "2026-12-13T18:57:53+02:00",
   "timezone": "Asia/Jerusalem",
   "sources": [
     {
@@ -15,16 +15,6 @@
     }
   ],
   "events": [
-    {
-      "id": "sportpalace:BB6C7F9A-F479-4FED-A1DE-02F57855FFD6:2026-12-05",
-      "date": "2026-12-05",
-      "time": "15:00",
-      "title": "מכבי ת\"א- עירוני טבריה",
-      "kind": "football",
-      "status": "confirmed",
-      "source": "sportpalace",
-      "url": "https://www.sportpalace.co.il/tlv-faclities/sport-halls/menora-hall/menorah-mivtachim-hall-events-calendar/מכבי-ת-א-עירוני-טבריה-2"
-    },
     {
       "id": "sportpalace:B4949470-720A-413B-8F76-5B33023D7F80:2026-12-12",
       "date": "2026-12-12",
