@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T10:51:57+02:00",
+  "generated_at": "2026-12-20T10:57:47+02:00",
   "timezone": "Asia/Jerusalem",
   "sources": [
     {
@@ -15,16 +15,6 @@
     }
   ],
   "events": [
-    {
-      "id": "sportpalace:B4949470-720A-413B-8F76-5B33023D7F80:2026-12-12",
-      "date": "2026-12-12",
-      "time": "21:00",
-      "title": "מכבי ת\"א- הפועל ירושלים",
-      "kind": "football",
-      "status": "confirmed",
-      "source": "sportpalace",
-      "url": "https://www.sportpalace.co.il/tlv-faclities/sport-halls/menora-hall/menorah-mivtachim-hall-events-calendar/מכבי-ת-א-הפועל-ירושלים-2"
-    },
     {
       "id": "sportpalace:B3B58203-F716-4336-B19B-E81B34BD9FE6:2026-12-19",
       "date": "2026-12-19",
