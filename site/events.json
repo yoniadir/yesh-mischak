@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T11:21:46+02:00",
+  "generated_at": "2026-12-27T11:45:54+02:00",
   "timezone": "Asia/Jerusalem",
   "sources": [
     {
@@ -15,16 +15,6 @@
     }
   ],
   "events": [
-    {
-      "id": "sportpalace:B3B58203-F716-4336-B19B-E81B34BD9FE6:2026-12-19",
-      "date": "2026-12-19",
-      "time": "15:00",
-      "title": "הפועל ת\"א- הפועל חיפה",
-      "kind": "football",
-      "status": "confirmed",
-      "source": "sportpalace",
-      "url": "https://www.sportpalace.co.il/tlv-faclities/sport-halls/menora-hall/menorah-mivtachim-hall-events-calendar/הפועל-ת-א-הפועל-חיפה"
-    },
     {
       "id": "sportpalace:332D3E36-0AEE-4A16-ADC5-33FFD1143181:2026-12-27",
       "date": "2026-12-27",
