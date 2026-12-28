@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T11:45:54+02:00",
+  "generated_at": "2026-12-28T12:46:24+02:00",
   "timezone": "Asia/Jerusalem",
   "sources": [
     {
@@ -50,6 +50,16 @@
       "date": "2027-01-09",
       "time": "19:00",
       "title": "מכבי תל אביב – מכבי נתניה",
+      "kind": "football",
+      "status": "tentative",
+      "source": "365scores",
+      "url": null
+    },
+    {
+      "id": "365scores:4932896",
+      "date": "2027-01-13",
+      "time": "13:30",
+      "title": "הפועל תל אביב – מכבי פתח תקוה",
       "kind": "football",
       "status": "tentative",
       "source": "365scores",
