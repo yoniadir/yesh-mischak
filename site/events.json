@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T12:46:24+02:00",
+  "generated_at": "2026-12-29T12:23:18+02:00",
   "timezone": "Asia/Jerusalem",
   "sources": [
     {
@@ -46,44 +46,44 @@
       "url": "https://www.sportpalace.co.il/tlv-faclities/sport-halls/menora-hall/menorah-mivtachim-hall-events-calendar/הפועל-ת-א-מכבי-ת-א-3"
     },
     {
-      "id": "365scores:4739234",
-      "date": "2027-01-09",
-      "time": "19:00",
-      "title": "מכבי תל אביב – מכבי נתניה",
+      "id": "sportpalace:0EE8883C-74D4-4F98-B896-638E6242199E:2027-01-10",
+      "date": "2027-01-10",
+      "time": "20:30",
+      "title": "מכבי ת\"א- מכבי נתניה",
       "kind": "football",
-      "status": "tentative",
-      "source": "365scores",
-      "url": null
+      "status": "confirmed",
+      "source": "sportpalace",
+      "url": "https://www.sportpalace.co.il/tlv-faclities/sport-halls/menora-hall/menorah-mivtachim-hall-events-calendar/מכבי-ת-א-מכבי-נתניה"
     },
     {
-      "id": "365scores:4932896",
-      "date": "2027-01-13",
-      "time": "13:30",
-      "title": "הפועל תל אביב – מכבי פתח תקוה",
+      "id": "sportpalace:C2B9F717-FF5D-49AE-84F5-38776AE4A989:2027-01-12",
+      "date": "2027-01-12",
+      "time": "20:00",
+      "title": "שמינית גביע המדינה הפועל ת\"א-מכבי פ\"ת",
       "kind": "football",
-      "status": "tentative",
-      "source": "365scores",
-      "url": null
+      "status": "confirmed",
+      "source": "sportpalace",
+      "url": "https://www.sportpalace.co.il/tlv-faclities/sport-halls/menora-hall/menorah-mivtachim-hall-events-calendar/שמינית-גביע-המדינה-הפועל-ת-א-מכבי-פ-ת"
     },
     {
-      "id": "365scores:4739227",
+      "id": "sportpalace:1AC61914-11A7-4829-B9E2-3F572F313CE0:2027-01-16",
       "date": "2027-01-16",
-      "time": "19:00",
-      "title": "הפועל תל אביב – עירוני קרית שמונה",
+      "time": "15:00",
+      "title": "הפועל ת\"א-הפועל ק\"ש",
       "kind": "football",
-      "status": "tentative",
-      "source": "365scores",
-      "url": null
+      "status": "confirmed",
+      "source": "sportpalace",
+      "url": "https://www.sportpalace.co.il/tlv-faclities/sport-halls/menora-hall/menorah-mivtachim-hall-events-calendar/הפועל-ת-א-הפועל-ק-ש"
     },
     {
-      "id": "365scores:4739219",
-      "date": "2027-01-23",
-      "time": "19:00",
-      "title": "מכבי תל אביב – בית\"ר ירושלים",
+      "id": "sportpalace:8D9AC63C-F58F-44CD-A0CF-9A53AD268F19:2027-01-25",
+      "date": "2027-01-25",
+      "time": "20:30",
+      "title": "מכבי ת\"א-בית\"ר ירושלים",
       "kind": "football",
-      "status": "tentative",
-      "source": "365scores",
-      "url": null
+      "status": "confirmed",
+      "source": "sportpalace",
+      "url": "https://www.sportpalace.co.il/tlv-faclities/sport-halls/menora-hall/menorah-mivtachim-hall-events-calendar/מכבי-ת-א-בית-ר-ירושלים-2"
     },
     {
       "id": "365scores:4739212",

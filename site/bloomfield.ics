@@ -55,7 +55,7 @@ SUMMARY:גביע המדינה סיבוב ח-מכבי ת"א-הפועל ת"
  א
 DTSTART;TZID=Asia/Jerusalem:20261227T200000
 DTEND;TZID=Asia/Jerusalem:20261227T220000
-DTSTAMP:20261228T104624Z
+DTSTAMP:20261229T102318Z
 UID:sportpalace:332D3E36-0AEE-4A16-ADC5-33FFD1143181:2026-12-27@yesh-misch
  ak
 URL:https://www.sportpalace.co.il/tlv-faclities/sport-halls/menora-hall/me
@@ -66,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:מכבי ת"א-הפועל ב"ש
 DTSTART;TZID=Asia/Jerusalem:20261230T203000
 DTEND;TZID=Asia/Jerusalem:20261230T223000
-DTSTAMP:20261228T104624Z
+DTSTAMP:20261229T102318Z
 UID:sportpalace:70B095C0-0B8A-4918-A548-A3CA0EFEAF16:2026-12-30@yesh-misch
  ak
 URL:https://www.sportpalace.co.il/tlv-faclities/sport-halls/menora-hall/me
@@ -76,10 +76,52 @@ BEGIN:VEVENT
 SUMMARY:הפועל ת"א- מכבי ת"א
 DTSTART;TZID=Asia/Jerusalem:20270104T203000
 DTEND;TZID=Asia/Jerusalem:20270104T223000
-DTSTAMP:20261228T104624Z
+DTSTAMP:20261229T102318Z
 UID:sportpalace:704ADC90-BC13-4DE7-B509-CF2B2E699E97:2027-01-04@yesh-misch
  ak
 URL:https://www.sportpalace.co.il/tlv-faclities/sport-halls/menora-hall/me
  norah-mivtachim-hall-events-calendar/הפועל-ת-א-מכבי-ת-א-3
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:מכבי ת"א- מכבי נתניה
+DTSTART;TZID=Asia/Jerusalem:20270110T203000
+DTEND;TZID=Asia/Jerusalem:20270110T223000
+DTSTAMP:20261229T102318Z
+UID:sportpalace:0EE8883C-74D4-4F98-B896-638E6242199E:2027-01-10@yesh-misch
+ ak
+URL:https://www.sportpalace.co.il/tlv-faclities/sport-halls/menora-hall/me
+ norah-mivtachim-hall-events-calendar/מכבי-ת-א-מכבי-נתניה
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:שמינית גביע המדינה הפועל ת"א-מכבי פ"ת
+DTSTART;TZID=Asia/Jerusalem:20270112T200000
+DTEND;TZID=Asia/Jerusalem:20270112T220000
+DTSTAMP:20261229T102318Z
+UID:sportpalace:C2B9F717-FF5D-49AE-84F5-38776AE4A989:2027-01-12@yesh-misch
+ ak
+URL:https://www.sportpalace.co.il/tlv-faclities/sport-halls/menora-hall/me
+ norah-mivtachim-hall-events-calendar/שמינית-גביע-המדינה-ה
+ פועל-ת-א-מכבי-פ-ת
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:הפועל ת"א-הפועל ק"ש
+DTSTART;TZID=Asia/Jerusalem:20270116T150000
+DTEND;TZID=Asia/Jerusalem:20270116T170000
+DTSTAMP:20261229T102318Z
+UID:sportpalace:1AC61914-11A7-4829-B9E2-3F572F313CE0:2027-01-16@yesh-misch
+ ak
+URL:https://www.sportpalace.co.il/tlv-faclities/sport-halls/menora-hall/me
+ norah-mivtachim-hall-events-calendar/הפועל-ת-א-הפועל-ק-ש
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:מכבי ת"א-בית"ר ירושלים
+DTSTART;TZID=Asia/Jerusalem:20270125T203000
+DTEND;TZID=Asia/Jerusalem:20270125T223000
+DTSTAMP:20261229T102318Z
+UID:sportpalace:8D9AC63C-F58F-44CD-A0CF-9A53AD268F19:2027-01-25@yesh-misch
+ ak
+URL:https://www.sportpalace.co.il/tlv-faclities/sport-halls/menora-hall/me
+ norah-mivtachim-hall-events-calendar/מכבי-ת-א-בית-ר-ירושלי
+ ם-2
 END:VEVENT
 END:VCALENDAR
